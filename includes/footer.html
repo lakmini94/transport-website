@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Point TMS</title>
+    <link rel="icon" href="assets/Green_Point_TMS.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <!-- NEW: Enhanced Footer -->
+    <footer class="text-white" style="background-color: #0a4275;">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">
+                        <img src="/assets/Green_Point_TMS.png" alt="Green Point TMS Logo" height="50" class="me-2">
+                        Green Point TMS
+                    </h5>
+                    <p>Leading provider of transport management solutions, helping businesses optimize operations and
+                        reduce costs since 2008.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com/@resoflexitsolutions" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Quick Links</h5>
+                    <div class="footer-links">
+                        <p><a href="/index.html">Home</a></p>
+                        <p><a href="/products.html">Products</a></p>
+                        <p><a href="#" id="footerModulesLink">Modules</a></p>
+                        <p><a href="/help.html">Support</a></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-4">Contact Us</h5>
+                    <div class="footer-links">
+                        <p>
+                            <i data-lucide="map-pin" class="me-2" width="16" height="16"></i>
+                            <a href="https://www.google.com/maps/place/Resoflex+IT+Solutions+(Pvt)+Ltd/@6.9123938,79.2306365,9z/data=!4m10!1m2!2m1!1sResoflex+IT+Solutions+(Pvt)+Ltd!3m6!1s0x3ae33a217f4503c9:0xfc8f7667f7ac07fb!8m2!3d7.513326!4d80.3486438!15sCh9SZXNvZmxleCBJVCBTb2x1dGlvbnMgKFB2dCkgTHRkkgEXY29tcHV0ZXJfc29mdHdhcmVfc3RvcmXgAQA!16s%2Fg%2F11h0b8bhl?entry=ttu"
+                                target="_blank" class="text-white text-decoration-none">
+                                Resoflex IT Solutions (Pvt) Ltd <br>
+                                Hettiyawatta, 12th Lane, Maweedalupotha, <br>
+                                Puttalam Road, Kurunegala, Sri Lanka
+                            </a>
+                        </p>
+                        <p><i data-lucide="phone" class="me-2" width="16" height="16"></i> +94 74 016 40 44</p>
+                        <p><i data-lucide="mail" class="me-2" width="16" height="16"></i> info@resoflexit.com</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 mb-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <p>Subscribe to get updates on new features and industry insights.</p>
+                    <form id="newsletterForm1" onsubmit="return handleNewsletterSubmit(event)">
+                        <div class="input-group">
+                            <input type="email" name="email" class="form-control" placeholder="Your email" required>
+                            <button class="btn btn-light" type="submit">Subscribe</button>
+                        </div>
+                        <div id="newsletterStatus1" class="mt-2 small"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center py-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            <p class="mb-0">© 2026 Green Point TMS. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- Bootstrap JS (REQUIRED for dropdown) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Lucide Icons (Stable version) -->
+    <script src="https://unpkg.com/lucide@0.378.0/dist/umd/lucide.min.js"></script>
+
+
+    <script>
+        function handleNewsletterSubmit(event) {
+            event.preventDefault();
+
+            const form = document.getElementById("newsletterForm1");
+            const statusDiv = document.getElementById("newsletterStatus1");
+            const submitBtn = form.querySelector("button");
+            const originalBtnText = submitBtn.innerHTML;
+            const email = form.email.value;
+
+            // Disable button while sending
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = "Subscribing...";
+
+            fetch("https://script.google.com/macros/s/AKfycbwR0cXa7BPNeTbOWgUf530sc_P2H_wELAgUWhYUjcUSFAIjK7oeJ2uGYRwJ5OOVMrBd/exec", {
+                method: "POST",
+                body: new URLSearchParams({
+                    email: email
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === "success") {
+                        statusDiv.innerHTML = '<span class="text-success">✓ Thanks for subscribing!</span>';
+                        form.reset();
+                    } else {
+                        statusDiv.innerHTML = '<span class="text-danger">Error. Please try again.</span>';
+                    }
+                })
+                .catch(error => {
+                    statusDiv.innerHTML = '<span class="text-danger">Error. Please try again.</span>';
+                })
+                .finally(() => {
+                    submitBtn.disabled = false;
+                    submitBtn.innerHTML = originalBtnText;
+                });
+
+            return false;
+        }
+    </script>
+
+
+    <script src="/main.js"></script>
+    <script>// NEWSLETTER SUBSCRIPTION FUNCTION
+
+        function handleNewsletterSubmit(event) {
+            event.preventDefault();
+
+            const form = document.getElementById("newsletterForm1");
+            const statusDiv = document.getElementById("newsletterStatus1");
+            const email = form.email.value;
+
+            fetch("https://script.google.com/macros/s/AKfycbwR0cXa7BPNeTbOWgUf530sc_P2H_wELAgUWhYUjcUSFAIjK7oeJ2uGYRwJ5OOVMrBd/exec", {
+                method: "POST",
+                body: new URLSearchParams({
+                    email: email
+                })
+            })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.status === "success") {
+                        statusDiv.innerHTML = '<span class="text-success">✓ Thanks for subscribing!</span>';
+                        form.reset();
+
+                        setTimeout(() => {
+                            submitBtn.disabled = false;
+                            submitBtn.innerHTML = originalBtnText;
+                        }, 2000);
+
+                    } else {
+                        statusDiv.innerHTML = '<span class="text-danger">Error. Please try again.</span>';
+                    }
+                })
+                .catch(error => {
+                    statusDiv.innerHTML = '<span class="text-danger">Error. Please try again.</span>';
+                });
+
+            return false;
+        }
+    </script>
+</body>
+
+</html>

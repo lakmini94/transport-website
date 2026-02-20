@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Point TMS - Help & Documentation</title>
+    <link rel="icon" href="assets/Green_Point_TMS.png">
+    <!-- Updated Bootstrap CSS with correct integrity hash -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link href="/style.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" style="background-color: #f3dcc3;">
+        <div class="container">
+            <a class="navbar-brand" href="/index.html">
+                <img src="/assets/Green_Point_TMS.png" alt="Green Point TMS Logo" height="80">
+            </a>
+            <a class="navbar-brand fw-bold" href="/index.html">Green Point TMS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/products.html">Products</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="modulesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Module Details
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="modulesDropdown">
+                            <li><a class="dropdown-item" href="/modules/vehicle_assets.html">Vehicle & Assets</a></li>
+                            <li><a class="dropdown-item" href="/modules/Mileage_&_Fuel_Costing.html">Fuel Management</a>
+                            </li>
+                            <li><a class="dropdown-item" href="/modules/Invoicing_&_Receivables.html">Invoicing &
+                                    Receivables</a></li>
+                            <li><a class="dropdown-item" href="/modules/Expense_&_Payable_Management.html">Expense &
+                                    Payable</a></li>
+                            <li><a class="dropdown-item" href="/modules/Repair_&_Service_Records.html">Repair & Service
+                                    Records</a></li>
+                            <li><a class="dropdown-item" href="/modules/Transport_ERP.html">Transport ERP</a></li>
+                        </ul>
+                    </li>
+
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/help.html">Help & Documentation</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" onclick="showInquiryModal()">Inquiries & Requests</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container help-content">
+        <div class="row">
+            <div class="col-lg-12">
+                <h1 class="mb-4 text-primary">Help & Documentation Center</h1>
+                <p class="lead mb-5">Find tutorials, guides, and documentation for Green Point TMS. Learn how to use our
+                    system effectively.</p>
+            </div>
+        </div>
+
+        <!-- Video Tutorials Section -->
+        <div class="help-section">
+            <h2 class="mb-4">Video Tutorials</h2>
+            <p>Watch step-by-step tutorials on YouTube:</p>
+
+            <div class="row mt-4">
+                <div class="col-md-6">
+                    <div class="help-card">
+                        <h4><i class="fas fa-play-circle doc-icon"></i>Getting Started</h4>
+                        <p>Learn how to set up your account, navigate the dashboard, and configure basic settings.</p>
+                        <a href="https://youtube.com/@resoflexitsolutions?si=TVu8gQAJor5S0OoM" target="_blank"
+                            class="btn btn-outline-primary">Watch Tutorial</a>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="help-card">
+                        <h4><i class="fas fa-truck doc-icon"></i>Vehicle Management</h4>
+                        <p>How to add vehicles, manage fleets, and track maintenance schedules.</p>
+                        <a href="https://youtube.com/@resoflexitsolutions?si=TVu8gQAJor5S0OoM" target="_blank"
+                            class="btn btn-outline-primary">Watch Tutorial</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Documentation Section -->
+        <div class="help-section">
+            <h2 class="mb-4">Documentation</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="help-card">
+                        <h4><i class="fas fa-book doc-icon"></i>User Manual</h4>
+                        <p>Complete user guide covering all features and modules.</p>
+                        <a href="#" class="btn btn-outline-success">Download PDF</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="help-card">
+                        <h4><i class="fas fa-cogs doc-icon"></i>Installation Guide</h4>
+                        <p>Step-by-step installation instructions for the TMS system.</p>
+                        <a href="#" class="btn btn-outline-success">Download PDF</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="help-card">
+                        <h4><i class="fas fa-chart-line doc-icon"></i>Reporting Guide</h4>
+                        <p>How to generate and interpret reports in the system.</p>
+                        <a href="#" class="btn btn-outline-success">Download PDF</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="help-section">
+            <h2 class="mb-4">Frequently Asked Questions</h2>
+            <div class="accordion" id="faqAccordion">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            How do I reset my password?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Go to the login page and click "Forgot Password". Enter your email address and follow the
+                            instructions sent to your inbox.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq2">
+                            How can I add new vehicles to the system?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Navigate to Vehicle Management → Add New Vehicle. Fill in the required details and save.
+                            Watch our video tutorial for a step-by-step guide.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#faq3">
+                            How do I generate monthly reports?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                        <div class="accordion-body">
+                            Go to Reports → Monthly Reports. Select the date range, choose report type, and click
+                            Generate. You can export to PDF or Excel.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Support Section -->
+        <div class="help-section">
+            <h2 class="mb-4">Need More Help?</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="help-card bg-light">
+                        <h4><i class="fas fa-headset doc-icon"></i>Technical Support</h4>
+                        <p>Contact our technical support team for assistance with system issues.</p>
+                        <ul class="doc-list mt-3">
+                            <li><i class="fas fa-phone doc-icon"></i> Support Hotline: +94 74 016 4044</li>
+                            <li><i class="fas fa-envelope doc-icon"></i> Email: info@resoflexit.com</li>
+                            <li><i class="fas fa-clock doc-icon"></i> Hours: Mon-Fri, 9:00 AM -4:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="help-card bg-light">
+                        <h4><i class="fas fa-comments doc-icon"></i>Support Request</h4>
+                        <p>Request with our support team in real-time during business hours.</p>
+                        <button class="btn btn-success mt-3" onclick="showInquiryModal()">
+                            <i class="fas fa-comment-dots"></i> Drop Your Support Request
+                        </button>
+                        <p class="small text-muted mt-2">Available: Monday to Friday, 9:00 AM - 4:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- NEW: Enhanced Footer -->
+    <footer class="text-white" style="background-color: #0a4275;">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">
+                        <img src="/assets/Green_Point_TMS.png" alt="Green Point TMS Logo" height="50" class="me-2">
+                        Green Point TMS
+                    </h5>
+                    <p>Leading provider of transport management solutions, helping businesses optimize operations and
+                        reduce costs since 2008.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com/@resoflexitsolutions" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Quick Links</h5>
+                    <div class="footer-links">
+                        <p><a href="/index.html">Home</a></p>
+                        <p><a href="/products.html">Products</a></p>
+                        <p><a href="#" id="footerModulesLink">Modules</a></p>
+                        <p><a href="/help.html">Support</a></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-4">Contact Us</h5>
+                    <div class="footer-links">
+                        <p>
+                            <i data-lucide="map-pin" class="me-2"></i>
+                            <a href="https://www.google.com/maps/place/Resoflex+IT+Solutions+(Pvt)+Ltd/@6.9123938,79.2306365,9z/data=!4m10!1m2!2m1!1sResoflex+IT+Solutions+(Pvt)+Ltd!3m6!1s0x3ae33a217f4503c9:0xfc8f7667f7ac07fb!8m2!3d7.513326!4d80.3486438!15sCh9SZXNvZmxleCBJVCBTb2x1dGlvbnMgKFB2dCkgTHRkkgEXY29tcHV0ZXJfc29mdHdhcmVfc3RvcmXgAQA!16s%2Fg%2F11h0b8bhl?entry=ttu"
+                                target="_blank" class="text-white text-decoration-none">
+                                Resoflex IT Solutions (Pvt) Ltd <br>
+                                Hettiyawatta, 12th Lane, Maweedalupotha, <br>
+                                Puttalam Road, Kurunegala, Sri Lanka
+                            </a>
+                        </p>
+                        <p><i class="fas fa-phone me-2"></i> +94 74 016 40 44</p>
+                        <p><i class="fas fa-envelope me-2"></i> info@resoflexit.com</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 mb-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <p>Subscribe to get updates on new features and industry insights.</p>
+                    <div class="input-group">
+                        <input type="email" class="form-control" placeholder="Your email">
+                        <button class="btn btn-light" type="button">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center py-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            <p class="mb-0">© 2026 Green Point TMS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Email Inquiry Modal -->
+<div id="inquiryModal" class="modal fade" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header" style="background-color: #0a4275; color: white;">
+                <h5 class="modal-title">Request Support / Inquiries </h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                    aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <p>Fill out this form to schedule a personalized demonstration or get support for Green Point TMS.</p>
+                
+                <!-- FIXED: Form opens correctly and contains all fields -->
+                <form id="inquiryForm" action="http://localhost:3000/send-inquiry" method="POST" enctype="multipart/form-data">
+                    
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="name" class="form-label">Full Name *</label>
+                            <input type="text" class="form-control" id="name" name="name" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="company" class="form-label">Company Name</label>
+                            <input type="text" class="form-control" id="company" name="company">
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label for="email" class="form-label">Email Address *</label>
+                            <input type="email" class="form-control" id="email" name="email" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label for="phone" class="form-label">Phone Number *</label>
+                            <input type="tel" class="form-control" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="modules" class="form-label">Area of Interest</label>
+                        <select class="form-select" id="modules" name="modules" multiple>
+                            <option value="Vehicle Management">Vehicle & Assets Management</option>
+                            <option value="Mileage Fuel">Mileage & Fuel Costing</option>
+                            <option value="Transport ERP">Transport ERP</option>
+                            <option value="Invoicing">Invoicing & Receivables</option>
+                            <option value="Expense Management">Expense & Payable Management</option>
+                            <option value="Repair Service">Repair & Service Records</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Sales Inquiry">Sales Inquiry</option>
+                        </select>
+                        <small class="text-muted">Hold Ctrl/Cmd to select multiple options</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="details" class="form-label">Details / Requirements *</label>
+                        <textarea class="form-control" id="details" name="details" rows="4"
+                            placeholder="Please describe your requirements or issues in detail..."
+                            required></textarea>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="screenshot" class="form-label">Screenshot (Optional)</label>
+                        <input type="file" class="form-control" id="screenshot" name="screenshot" accept="image/*">
+                        <small class="text-muted">You can upload a screenshot if you're reporting an issue</small>
+                    </div>
+
+                    <div class="mb-3">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="newsletter" name="newsletter">
+                            <label class="form-check-label" for="newsletter">
+                                Subscribe to our newsletter for updates
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="loading text-center" style="display: none;">
+                        <div class="spinner-border text-primary" role="status">
+                            <span class="visually-hidden">Loading...</span>
+                        </div>
+                        <p>Sending your message...</p>
+                    </div>
+
+                    <div class="error-message alert alert-danger" style="display: none;"></div>
+                    <div class="sent-message alert alert-success" style="display: none;">
+                        <strong>Thank you!</strong> Your message has been sent. We'll contact you shortly.
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary btn-lg">Submit Request</button>
+                    </div>
+                </form> <!-- FIXED: Form closes here -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FIXED: New JavaScript that sends to your local server -->
+<script>
+document.getElementById("inquiryForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const form = document.getElementById("inquiryForm");
+    const modal = bootstrap.Modal.getInstance(document.getElementById('inquiryModal'));
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const loadingDiv = form.querySelector('.loading');
+    const errorDiv = form.querySelector('.error-message');
+    const successDiv = form.querySelector('.sent-message');
+    
+    // Show loading state
+    submitBtn.disabled = true;
+    submitBtn.innerHTML = '<span class="spinner-border spinner-border-sm"></span> Sending...';
+    loadingDiv.style.display = 'block';
+    errorDiv.style.display = 'none';
+    successDiv.style.display = 'none';
+
+    try {
+        // Create FormData object (this handles file uploads automatically)
+        const formData = new FormData(form);
+        
+        // Handle multiple select for modules
+        const modulesSelect = document.getElementById('modules');
+        const selectedModules = Array.from(modulesSelect.selectedOptions)
+            .map(o => o.value).join(", ");
+        formData.set('modules', selectedModules);
+
+        // Send to your local server
+        const response = await fetch('http://localhost:3000/send-inquiry', {
+            method: 'POST',
+            body: formData  // FormData automatically sets correct headers
+        });
+
+        const result = await response.json();
+
+        if (result.success) {
+            // Success
+            loadingDiv.style.display = 'none';
+            successDiv.style.display = 'block';
+            
+            // Reset form
+            form.reset();
+            
+            // Close modal after 2 seconds
+            setTimeout(() => {
+                if (modal) modal.hide();
+                successDiv.style.display = 'none';
+            }, 2000);
+        } else {
+            throw new Error(result.error || 'Unknown error');
+        }
+    } catch (error) {
+        console.error("Error:", error);
+        
+        // Show error
+        loadingDiv.style.display = 'none';
+        errorDiv.style.display = 'block';
+        errorDiv.innerHTML = '<strong>Error!</strong> Could not send message. Make sure the server is running at http://localhost:3000';
+    } finally {
+        // Reset button
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = 'Submit Request';
+    }
+});
+
+// Reset form when modal is closed
+document.getElementById('inquiryModal').addEventListener('hidden.bs.modal', function () {
+    const form = document.getElementById('inquiryForm');
+    const successDiv = form.querySelector('.sent-message');
+    const errorDiv = form.querySelector('.error-message');
+    const loadingDiv = form.querySelector('.loading');
+    
+    // Hide all status messages
+    if (successDiv) successDiv.style.display = 'none';
+    if (errorDiv) errorDiv.style.display = 'none';
+    if (loadingDiv) loadingDiv.style.display = 'none';
+});
+</script>
+
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Updated Bootstrap JS with correct integrity hash -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const footerLink = document.getElementById("footerModulesLink");
+            const dropdownTrigger = document.getElementById("modulesDropdown");
+
+            // Only run if both elements exist
+            if (footerLink && dropdownTrigger) {
+
+                footerLink.addEventListener("click", function (e) {
+                    e.preventDefault();
+
+                    // Scroll to top smoothly
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+
+                    // Small delay before opening dropdown
+                    setTimeout(function () {
+                        const dropdown = new bootstrap.Dropdown(dropdownTrigger);
+                        dropdown.show();
+                    }, 400);
+                });
+
+            }
+
+        });</script>
+    <script src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>

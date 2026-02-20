@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Green Point TMS</title>
+  <link rel="icon" href="assets/Green_Point_TMS.png">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="/style.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-light fixed-top" style="background-color:#f3dcc3;">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="/assets/Green_Point_TMS.png" alt="" height="100">
+      </a>
+      <a class="navbar-brand" href="#">Green Point TMS</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto"> <!-- Changed from ml-auto to ms-auto for Bootstrap 5 -->
+          <li class="nav-item ">
+            <a class="nav-link" href="/index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Products</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="modulesDropdown" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Module Details
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="modulesDropdown">
+              <li><a class="dropdown-item" href="/modules/vehicle_assets.html">Vehicle & Assets</a></li>
+              <li><a class="dropdown-item" href="/modules/Mileage_&_Fuel_Costing.html">Fuel Management</a></li>
+              <li><a class="dropdown-item" href="/modules/Invoicing_&_Receivables.html">Invoicing & Receivables</a></li>
+              <li><a class="dropdown-item" href="/modules/Expense_&_Payable_Management.html">Expense & Payable</a></li>
+              <li><a class="dropdown-item" href="/modules/Repair_&_Service_Records.html">Repair & Service Records</a></li>
+              <li><a class="dropdown-item" href="/modules/Transport_ERP.html">Transport ERP</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="https://youtube.com/@resoflexitsolutions?si=TVu8gQAJor5S0OoM" target="_blank">Help
+              & Docusments</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/help.html">Inquiries & Requests</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- ================= PRODUCTS SECTION ================= -->
+  <section class="products-section py-5">
+    <div class="container">
+
+      <!-- Section Header -->
+      <div class="text-center mb-5">
+        <span class="badge bg-success mb-3">OUR SOLUTIONS</span>
+        <h2 class="fw-bold">Complete Transport Management Solutions</h2>
+
+      </div>
+
+      <div class="row g-4">
+
+        <!-- Vehicle & Assets -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card h-100">
+            <div class="product-icon">
+              <i data-lucide="truck"></i>
+            </div>
+            <img src="/assets/Vehicle & Assets Management.jpg.jpeg" class="product-img" alt="Vehicle Management">
+            <div class="product-content">
+              <h5>Vehicle & Assets Management</h5>
+              <p>
+                Track and manage your fleet, maintenance schedules, and asset lifecycle.
+              </p>
+              <a href="/modules/vehicle_assets.html" class="product-link">
+                View Details →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mileage & Fuel -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card h-100">
+            <div class="product-icon">
+              <i data-lucide="fuel"></i>
+            </div>
+            <img src="/assets/Mileage & Fuel Costing.jpg" class="product-img" alt="Fuel Costing">
+            <div class="product-content">
+              <h5>Mileage & Fuel Costing</h5>
+              <p>
+                Monitor fuel consumption and optimize operational costs.
+              </p>
+              <a href="/modules/Mileage_&_Fuel_Costing.html" class="product-link">
+                View Details →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Transport ERP (Highlighted) -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card h-100 highlight-card">
+            <div class="product-icon">
+              <i data-lucide="layers"></i>
+            </div>
+            <img src="/assets/Transport ERP.jpg.jpeg" class="product-img" alt="Transport ERP">
+            <div class="product-content">
+              <h5>Transport ERP</h5>
+              <p>
+                End-to-end ERP for transport and logistics businesses.
+              </p>
+              <a href="/modules/Transport_ERP.html" class="product-link">
+                View Details →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Invoicing -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card h-100">
+            <div class="product-icon">
+              <i data-lucide="file-text"></i>
+            </div>
+            <img src="/assets/Invoicing & Receivables.jpg" class="product-img" alt="Invoicing">
+            <div class="product-content">
+              <h5>Invoicing & Receivables</h5>
+              <p>
+                Automate billing, track payments, and improve cash flow visibility.
+              </p>
+              <a href="/modules/Invoicing_&_Receivables.html" class="product-link">
+                View Details →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Expense -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card h-100">
+            <div class="product-icon">
+              <i data-lucide="credit-card"></i>
+            </div>
+            <img src="/assets/Expense & Payable Management.jpg" class="product-img" alt="Expense Management">
+            <div class="product-content">
+              <h5>Expense & Payable Management</h5>
+              <p>
+                Track expenses and manage operational costs efficiently.
+              </p>
+              <a href="/modules/Expense_&_Payable_Management.html" class="product-link">
+                View Details →
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Repair -->
+        <div class="col-lg-4 col-md-6">
+          <div class="product-card h-100">
+            <div class="product-icon">
+              <i data-lucide="wrench"></i>
+            </div>
+            <img src="/assets/Repair & Service Records.jpg.jpeg" class="product-img" alt="Repair Records">
+            <div class="product-content">
+              <h5>Repair & Service Records</h5>
+              <p>
+                Maintain service history and repair workflows.
+              </p>
+              <a href="/modules/Repair_&_Service_Records.html" class="product-link">
+                View Details →
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- NEW: Enhanced Footer -->
+  <footer class="text-white" style="background-color: #0a4275;">
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-lg-4 mb-4">
+          <h5 class="mb-4">
+            <img src="/assets/Green_Point_TMS.png" alt="Green Point TMS Logo" height="50" class="me-2">
+            Green Point TMS
+          </h5>
+          <p>Leading provider of transport management solutions, helping businesses optimize operations and
+            reduce costs since 2008.</p>
+          <div class="social-icons mt-4">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://youtube.com/@resoflexitsolutions" target="_blank"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6 mb-4">
+          <h5 class="mb-4">Quick Links</h5>
+          <div class="footer-links">
+            <p><a href="/index.html">Home</a></p>
+            <p><a href="#">Products</a></p>
+            <p><a href="#" id="footerModulesLink">Modules</a></p>
+            <p><a href="/help.html">Support</a></p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6 mb-4">
+          <h5 class="mb-4">Contact Us</h5>
+          <div class="footer-links">
+            <p>
+              <i data-lucide="map-pin" class="me-2"></i>
+              <a href="https://www.google.com/maps/place/Resoflex+IT+Solutions+(Pvt)+Ltd/@6.9123938,79.2306365,9z/data=!4m10!1m2!2m1!1sResoflex+IT+Solutions+(Pvt)+Ltd!3m6!1s0x3ae33a217f4503c9:0xfc8f7667f7ac07fb!8m2!3d7.513326!4d80.3486438!15sCh9SZXNvZmxleCBJVCBTb2x1dGlvbnMgKFB2dCkgTHRkkgEXY29tcHV0ZXJfc29mdHdhcmVfc3RvcmXgAQA!16s%2Fg%2F11h0b8bhl?entry=ttu"
+                target="_blank" class="text-white text-decoration-none">
+                Resoflex IT Solutions (Pvt) Ltd <br>
+                Hettiyawatta, 12th Lane, Maweedalupotha, <br>
+                Puttalam Road, Kurunegala, Sri Lanka
+              </a>
+            </p>
+            <p><i class="fas fa-phone me-2"></i> +94 74 016 40 44</p>
+            <p><i class="fas fa-envelope me-2"></i> info@resoflexit.com</p>
+          </div>
+        </div>
+
+        <div class="col-lg-3 mb-4">
+          <h5 class="mb-4">Newsletter</h5>
+          <p>Subscribe to get updates on new features and industry insights.</p>
+          <div class="input-group">
+            <input type="email" class="form-control" placeholder="Your email">
+            <button class="btn btn-light" type="button">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center py-3" style="background-color: rgba(0, 0, 0, 0.2);">
+      <p class="mb-0">© 2026 Green Point TMS. All rights reserved.</p>
+    </div>
+  </footer>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="/main.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    lucide.createIcons();
+  </script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+
+      const footerLink = document.getElementById("footerModulesLink");
+      const dropdownTrigger = document.getElementById("modulesDropdown");
+
+      // Only run if both elements exist
+      if (footerLink && dropdownTrigger) {
+
+        footerLink.addEventListener("click", function (e) {
+          e.preventDefault();
+
+          // Scroll to top smoothly
+          window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+          });
+
+          // Small delay before opening dropdown
+          setTimeout(function () {
+            const dropdown = new bootstrap.Dropdown(dropdownTrigger);
+            dropdown.show();
+          }, 400);
+        });
+
+      }
+
+    });</script>
+</body>
+
+</html>

@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green Point TMS</title>
+    <link rel="icon" href="assets/Green_Point_TMS.png">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Animate CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link href="/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top" style="background-color:#f3dcc3;">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <img src="/assets/Green_Point_TMS.png" alt="" height="100">
+            </a>
+            <a class="navbar-brand" href="#">Green Point TMS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav ms-auto"> <!-- Changed from ml-auto to ms-auto for Bootstrap 5 -->
+                    <li class="nav-item ">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/products.html">Products</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="modulesDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Module Details
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="modulesDropdown">
+                            <li><a class="dropdown-item" href="/modules/vehicle_assets.html">Vehicle & Assets</a></li>
+                            <li><a class="dropdown-item" href="/modules/Mileage_&_Fuel_Costing.html">Fuel Management</a>
+                            </li>
+                            <li><a class="dropdown-item" href="/modules/Invoicing_&_Receivables.html">Invoicing &
+                                    Receivables</a></li>
+                            <li><a class="dropdown-item" href="/modules/Expense_&_Payable_Management.html">Expense &
+                                    Payable</a></li>
+                            <li><a class="dropdown-item" href="/modules/Repair_&_Service_Records.html">Repair & Service
+                                    Records</a></li>
+                            <li><a class="dropdown-item" href="/modules/Transport_ERP.html">Transport ERP</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="https://youtube.com/@resoflexitsolutions?si=TVu8gQAJor5S0OoM"
+                            target="_blank">Help & Docusments</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/help.html">Inquiries & Requests</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel - FIXED -->
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <!-- Indicators - FIXED: Only first button has "active" class -->
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                class="active"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"></button>
+            <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4"></button>
+        </div>
+
+        <div class="carousel-inner">
+
+            <!-- Slide 1 -->
+            <div class="carousel-item active">
+                <!-- Desktop Image -->
+                <img src="/assets/carousel/desktop/3.jpg" class="d-none d-md-block w-100" alt="Fuel & Mileage Tracking">
+
+                <!-- Mobile Image -->
+                <img src="/assets/carousel/mobile/5.jpg" class="d-block d-md-none w-100" alt="Fuel & Mileage Tracking">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Fuel & Mileage Tracking</h5>
+                    <p>Monitor fuel consumption in real-time, track mileage accurately,optimize routes to reduce
+                        operational costs. Our system integrates with fuel cards and GPS for precise tracking and
+                        reporting.</p>
+                </div>
+
+                <!-- Mobile Caption -->
+                <div class="carousel-caption-mobile d-md-none">
+                    <h5>Fuel Tracking</h5>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="carousel-item">
+                <img src="/assets/carousel/desktop/2.jpg" class="d-none d-md-block w-100">
+                <img src="/assets/carousel/mobile/1.jpg" class="d-block d-md-none w-100">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Assets Management</h5>
+                    <p>Complete visibility and control over your entire fleet. Track vehicle locations, maintenance
+                        schedules, driver assignments, and asset lifecycle from a single dashboard.</p>
+                </div>
+
+                <div class="carousel-caption-mobile d-md-none">
+                    <h5>Assets</h5>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="carousel-item">
+                <!-- Desktop Image -->
+                <img src="/assets/carousel/desktop/1.jpg" class="d-none d-md-block w-100" alt="Fuel & Mileage Tracking">
+
+                <!-- Mobile Image -->
+                <img src="/assets/carousel/mobile/2.jpeg" class="d-block d-md-none w-100" alt="Fuel & Mileage Tracking">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Consumable & Tool Inventory</h5>
+                    <p>Manage parts inventory, track tool usage, and automate reordering of consumables. Reduce waste
+                        and ensure critical items are always in stock.</p>
+                </div>
+                <!-- Mobile Caption -->
+                <div class="carousel-caption-mobile d-md-none">
+                    <h5>Tool Inventory</h5>
+                </div>
+            </div>
+
+
+            <!-- Slide 4 -->
+            <div class="carousel-item">
+                <!-- Desktop Image -->
+                <img src="/assets/carousel/desktop/4.jpg" class="d-none d-md-block w-100" alt="Fuel & Mileage Tracking">
+
+                <!-- Mobile Image -->
+                <img src="/assets/carousel/mobile/3.jpg" class="d-block d-md-none w-100" alt="Fuel & Mileage Tracking">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Integrated Accounts & Finance</h5>
+                    <p>Seamless financial management with automated invoicing, accounts receivable/payable, expense
+                        tracking, and financial reporting.</p>
+                </div>
+                <!-- Mobile Caption -->
+                <div class="carousel-caption-mobile d-md-none">
+                    <h5>Accounts & Finance</h5>
+                </div>
+            </div>
+
+
+            <!-- Slide 5 -->
+            <div class="carousel-item">
+                <!-- Desktop Image -->
+                <img src="/assets/carousel/desktop/5.jpg" class="d-none d-md-block w-100" alt="Fuel & Mileage Tracking">
+
+                <!-- Mobile Image -->
+                <img src="/assets/carousel/mobile/4.jpg" class="d-block d-md-none w-100" alt="Fuel & Mileage Tracking">
+
+                <div class="carousel-caption d-none d-md-block">
+                    <h5>Why Green Point TMS?</h5>
+                    <p>Industry-specific solutions designed for transport businesses, with scalable architecture. Join
+                        100+ companies that have optimized their operations with our platform.</p>
+
+                </div>
+                <!-- Mobile Caption -->
+                <div class="carousel-caption-mobile d-md-none">
+                    <h5>Why Green Point TMS?</h5>
+                </div>
+            </div>
+        </div>
+
+        <!-- Carousel Controls - FIXED with proper closing tags -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+
+    <!-- NEW: Features Section -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="section-title">Why Choose Green Point TMS?</h2>
+            <p class="text-center mb-5 lead">Comprehensive solutions designed specifically for transport and logistics
+                businesses</p>
+
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card animate__animated animate__fadeInUp">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-truck"></i>
+                            </div>
+                            <h5 class="card-title">Fleet Management</h5>
+                            <p class="card-text">Complete control over your vehicles, drivers, and maintenance schedules
+                                in one centralized platform.</p>
+                            <a href="/modules/Repair_&_Service_Records.html" class="btn btn-outline-primary">Learn
+                                More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card animate__animated animate__fadeInUp animate__delay-1s">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-gas-pump"></i>
+                            </div>
+                            <h5 class="card-title">Fuel Tracking</h5>
+                            <p class="card-text">Monitor fuel consumption, optimize routes, and reduce costs with
+                                real-time tracking and analytics.</p>
+                            <a href="/modules/Mileage_&_Fuel_Costing.html" class="btn btn-outline-primary">Learn
+                                More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-boxes"></i>
+                            </div>
+                            <h5 class="card-title">Inventory Management</h5>
+                            <p class="card-text">Track parts, tools, and consumables with automated reordering and stock
+                                level alerts.</p>
+                            <a href="/modules/vehicle_assets.html" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <div class="feature-card animate__animated animate__fadeInUp animate__delay-3s">
+                        <div class="card-body text-center">
+                            <div class="feature-icon">
+                                <i class="fas fa-chart-line"></i>
+                            </div>
+                            <h5 class="card-title">Financial Suite</h5>
+                            <p class="card-text">Integrated accounting, invoicing, and financial reporting tailored for
+                                transport businesses.</p>
+                            <a href="/modules/Expense_&_Payable_Management.html" class="btn btn-outline-primary">Learn
+                                More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: CTA Section -->
+    <section id="demoRequest" class="cta-section">
+        <div class="container">
+            <h2 class="mb-4">Ready to Transform Your Transport Business?</h2>
+            <p class="lead mb-5">Join hundreds of successful transport companies using Green Point TMS</p>
+            <div class="d-flex flex-column flex-md-row justify-content-center align-items-center gap-3">
+
+                <button class="cta-button" id="demoBtn">
+
+                    <i class="fas fa-calendar-alt me-2"></i> Request Free Demo
+                </button>
+                <a href="/products.html" class="btn btn-outline-light btn-lg">
+                    <i class="fas fa-box me-2"></i> View All Features
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW: Enhanced Footer -->
+    <footer class="text-white" style="background-color: #0a4275;">
+        <div class="container py-5">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-4">
+                        <img src="/assets/Green_Point_TMS.png" alt="Green Point TMS Logo" height="50" class="me-2">
+                        Green Point TMS
+                    </h5>
+                    <p>Leading provider of transport management solutions, helping businesses optimize operations and
+                        reduce costs since 2008.</p>
+                    <div class="social-icons mt-4">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://youtube.com/@resoflexitsolutions" target="_blank"><i
+                                class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5 class="mb-4">Quick Links</h5>
+                    <div class="footer-links">
+                        <p><a href="#">Home</a></p>
+                        <p><a href="/products.html">Products</a></p>
+                        <p><a href="#" id="footerModulesLink">Modules</a></p>
+                        <p><a href="/help.html">Support</a></p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5 class="mb-4">Contact Us</h5>
+                    <div class="footer-links">
+                        <p>
+                            <i data-lucide="map-pin" class="me-2"></i>
+                            <a href="https://www.google.com/maps/place/Resoflex+IT+Solutions+(Pvt)+Ltd/@6.9123938,79.2306365,9z/data=!4m10!1m2!2m1!1sResoflex+IT+Solutions+(Pvt)+Ltd!3m6!1s0x3ae33a217f4503c9:0xfc8f7667f7ac07fb!8m2!3d7.513326!4d80.3486438!15sCh9SZXNvZmxleCBJVCBTb2x1dGlvbnMgKFB2dCkgTHRkkgEXY29tcHV0ZXJfc29mdHdhcmVfc3RvcmXgAQA!16s%2Fg%2F11h0b8bhl?entry=ttu"
+                                target="_blank" class="text-white text-decoration-none">
+                                Resoflex IT Solutions (Pvt) Ltd <br>
+                                Hettiyawatta, 12th Lane, Maweedalupotha, <br>
+                                Puttalam Road, Kurunegala, Sri Lanka
+                            </a>
+                        </p>
+                        <p><i class="fas fa-phone me-2"></i> +94 74 016 40 44</p>
+                        <p><i class="fas fa-envelope me-2"></i> info@resoflexit.com</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 mb-4">
+                    <h5 class="mb-4">Newsletter</h5>
+                    <p>Subscribe to get updates on new features and industry insights.</p>
+                    <form id="newsletterForm" onsubmit="return handleNewsletterSubmit(event)">
+                        <div class="input-group">
+                            <input type="email" name="email" class="form-control" placeholder="Your email" required>
+                            <button class="btn btn-light" type="submit">Subscribe</button>
+                        </div>
+                        <div id="newsletterStatus" class="mt-2 small"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center py-3" style="background-color: rgba(0, 0, 0, 0.2);">
+            <p class="mb-0">© 2026 Green Point TMS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <script>
+        // Carousel initialization
+        document.addEventListener('DOMContentLoaded', function () {
+            var myCarousel = document.getElementById('carouselExampleIndicators');
+            var carousel = new bootstrap.Carousel(myCarousel, {
+                interval: 5000,
+                wrap: true
+            });
+
+            // Animation on scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('animate__animated', 'animate__fadeInUp');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe feature cards
+            document.querySelectorAll('.feature-card').forEach(card => {
+                observer.observe(card);
+            });
+        });
+
+        // Modal function (from your main.js)
+        function showInquiryModal() {
+            const modalEl = document.getElementById('inquiryModal');
+
+            if (!modalEl) {
+                console.error('Inquiry modal not found in DOM');
+                return;
+            }
+
+            const modal = bootstrap.Modal.getOrCreateInstance(modalEl);
+            modal.show();
+        }
+
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const footerLink = document.getElementById("footerModulesLink");
+            const dropdownTrigger = document.getElementById("modulesDropdown");
+
+            // Only run if both elements exist
+            if (footerLink && dropdownTrigger) {
+
+                footerLink.addEventListener("click", function (e) {
+                    e.preventDefault();
+
+                    // Scroll to top smoothly
+                    window.scrollTo({
+                        top: 0,
+                        behavior: "smooth"
+                    });
+
+                    // Small delay before opening dropdown
+                    setTimeout(function () {
+                        const dropdown = new bootstrap.Dropdown(dropdownTrigger);
+                        dropdown.show();
+                    }, 400);
+                });
+
+            }
+
+        });</script>
+
+    <script src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+
+    <!-- Inquiry Modal -->
+    <div class="modal fade" id="inquiryModal" tabindex="-1" aria-labelledby="inquiryModalLabel">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+
+                <div class="modal-header">
+                    <h5 class="modal-title" id="inquiryModalLabel">Request a Free Demo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"
+                        aria-label="Close"></button>
+                </div>
+
+                <div class="modal-body">
+                    <form id="demoForm">
+                        <div class="mb-3">
+                            <label class="form-label">Company Name</label>
+                            <input type="text" name="company" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Contact Number</label>
+                            <input type="tel" name="phone" class="form-control" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" name="email" class="form-control">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Message</label>
+                            <textarea name="message" class="form-control" rows="3"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">
+                            Submit Request
+                        </button>
+
+                        <div id="formStatus" class="text-center mt-3"></div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Auto-open modal when coming from module pages
+        document.addEventListener('DOMContentLoaded', function () {
+            if (window.location.hash === '#open-demo') {
+                // Remove the hash from URL
+                history.replaceState(null, null, window.location.pathname);
+
+                // Open the modal
+                setTimeout(function () {
+                    const modalEl = document.getElementById('inquiryModal');
+                    if (modalEl) {
+                        const modal = new bootstrap.Modal(modalEl);
+                        modal.show();
+                    }
+                }, 500);
+            }
+        });
+    </script>
+</body>
+
+</html>
